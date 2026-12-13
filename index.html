@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Виталина & Илья — 24 июля 2027</title>
+<meta name="description" content="Приглашение на свадьбу Виталины и Ильи. 24 июля 2027, Пенза.">
+<meta property="og:title" content="Виталина & Илья — приглашение на свадьбу">
+<meta property="og:description" content="24 июля 2027 · Пенза. Будем счастливы видеть вас!">
+<meta name="theme-color" content="#2a0d15">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%236d1f2f'/%3E%3Ctext x='50' y='64' font-size='42' text-anchor='middle' fill='%23f4ebdd' font-family='serif'%3EВ%26И%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#2a0d15;
+  --bg-2:#1b0709;
+  --bg-3:#38111e;
+  --oxblood:#561828;
+  --sand:#e7d5b7;
+  --sand-dim:#b9a387;
+  --rose:#c58b86;
+  --line:rgba(231,213,183,.2);
+  --line-2:rgba(231,213,183,.4);
+  --display:'Playfair Display', Georgia, 'Times New Roman', serif;
+  --serif:'Cormorant Garamond', Georgia, serif;
+  --sans:'Montserrat', system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg-2)}
+body{
+  font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.55;
+  color:var(--sand);background:var(--bg);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img,svg,iframe{display:block;max-width:100%}
+a{color:inherit}
+section{position:relative}
+.wrap{width:min(1040px,100% - 40px);margin-inline:auto}
+.narrow{width:min(680px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:400;line-height:1.15}
+
+.eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.34em;font-size:.66rem;color:var(--rose);font-weight:500}
+.section{padding:clamp(70px,11vw,120px) 0}
+.section-title{
+  font-family:var(--display);font-style:italic;font-weight:400;
+  font-size:clamp(2.1rem,6.4vw,3.3rem);color:var(--sand);text-align:center;margin:.3em 0 .45em;
+}
+.lead{text-align:center;color:var(--sand-dim);max-width:560px;margin:0 auto 2.2em}
+.divider{display:flex;align-items:center;gap:14px;justify-content:center;margin:22px auto;color:var(--sand);width:min(240px,70%)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:currentColor;opacity:.4}
+.divider i{width:6px;height:6px;background:currentColor;transform:rotate(45deg)}
+
+.btn{
+  display:inline-block;border:1px solid var(--sand);background:var(--sand);color:var(--bg-2);
+  padding:1.05em 2.3em;font:600 .66rem/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;
+  text-decoration:none;cursor:pointer;transition:background .25s,color .25s;
+}
+.btn:hover{background:transparent;color:var(--sand)}
+.btn.ghost{background:transparent;color:var(--sand);border-color:var(--line-2)}
+.btn.ghost:hover{background:var(--sand);color:var(--bg-2)}
+.btn:disabled{opacity:.55;cursor:wait}
+
+/* ---------- COVER ---------- */
+.js body.locked{overflow:hidden}
+#cover{display:none}
+.js #cover{
+  display:grid;place-items:center;position:fixed;inset:0;z-index:100;overflow:hidden;
+  color:var(--sand);text-align:center;background:var(--bg-2);
+  transition:transform 1.1s cubic-bezier(.7,0,.2,1);
+}
+#cover.open{transform:translateY(-101%)}
+#cover video,#cover .cover-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.4) sepia(.5) contrast(1.1) brightness(.8)}
+#cover video::-webkit-media-controls,#cover video::-webkit-media-controls-start-playback-button,#cover video::-webkit-media-controls-overlay-play-button{display:none!important;-webkit-appearance:none}
+#cover video{pointer-events:none}
+#cover::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(27,7,9,.7) 0%,rgba(42,13,21,.35) 42%,rgba(27,7,9,.92) 100%);
+}
+.cover-in{position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center;min-height:100svh;justify-content:space-between;padding:clamp(40px,8vh,72px) 24px}
+.cover-top{font-family:var(--sans);letter-spacing:.42em;text-transform:uppercase;font-size:.62rem;opacity:.85}
+.cover-mid .t{font-family:var(--display);font-size:clamp(.95rem,3.6vw,1.2rem);letter-spacing:.55em;text-transform:uppercase;margin-bottom:1em;padding-left:.55em}
+.cover-mid .n{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(3rem,14.5vw,5.8rem);line-height:1.08;display:block}
+.cover-mid .amp{font-family:var(--display);font-style:italic;font-size:1.6rem;display:block;margin:.15em 0;color:var(--rose)}
+.cover-mid .d{font-family:var(--sans);margin-top:28px;letter-spacing:.42em;font-size:.82rem;font-weight:500;padding-left:.42em}
+.unlock{width:min(300px,82vw);text-align:center}
+.unlock p{font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px;opacity:.85}
+.track{position:relative;height:58px;border:1px solid var(--line-2);border-radius:40px;background:rgba(231,213,183,.08);backdrop-filter:blur(3px);touch-action:none}
+.track span{position:absolute;inset:0;display:grid;place-items:center;padding-left:48px;font-family:var(--sans);font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;pointer-events:none}
+.handle{position:absolute;left:4px;top:4px;width:48px;height:48px;border-radius:50%;border:0;background:var(--sand);color:var(--bg-2);cursor:grab;display:grid;place-items:center;font-size:1.5rem;line-height:1}
+.handle:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.handle.snap{transition:transform .3s}
+.music-btn{position:fixed;right:16px;bottom:16px;z-index:50;width:46px;height:46px;border-radius:50%;border:1px solid var(--line-2);background:rgba(27,7,9,.85);color:var(--sand);cursor:pointer;display:none;place-items:center;font-size:1.1rem;backdrop-filter:blur(4px)}
+.music-btn.show{display:grid}
+.music-btn.off::after{content:"";position:absolute;width:55%;height:1.5px;background:var(--sand);transform:rotate(-45deg)}
+
+/* ---------- INVITE + КОЛЛАЖ ---------- */
+.invite{background:var(--bg);padding:clamp(70px,11vw,120px) 0;overflow:hidden}
+.collage{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,22px);max-width:1000px;margin:clamp(24px,5vw,48px) auto clamp(48px,8vw,90px);padding:0 clamp(12px,3vw,28px)}
+.pol{
+  background:#d9ccb3;padding:3.4% 3.4% 15%;position:relative;
+  box-shadow:0 22px 44px rgba(0,0,0,.55),0 2px 6px rgba(0,0,0,.4);
+  transform:translateY(var(--y,0)) rotate(var(--r,0deg));
+  transition:transform .5s ease;
+}
+.pol:hover{transform:translateY(var(--y,0)) rotate(0deg) scale(1.04);z-index:5}
+.pol img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;filter:grayscale(1) contrast(1.1) brightness(.96)}
+.pol:nth-child(1){--r:-4deg}
+.pol:nth-child(2){--r:2deg;--y:-5%;z-index:2}
+.pol:nth-child(3){--r:4deg}
+.pol:nth-child(4){--r:3deg}
+.pol:nth-child(5){--r:-2deg;--y:5%;z-index:2}
+.pol:nth-child(6){--r:-4deg}
+.invite-text{max-width:680px;width:calc(100% - 40px);margin-inline:auto;text-align:center}
+.invite-text p{font-size:1.25rem;margin-bottom:1em}
+.invite-text .sign{font-family:var(--display);font-style:italic;font-size:1.9rem;margin:.5em 0 1em}
+@media (max-width:620px){
+  .collage{grid-template-columns:repeat(2,1fr);row-gap:22px}
+  .pol:nth-child(n){--y:0}
+  .pol:nth-child(even){--y:5%}
+  .pol:nth-child(1){--r:-3deg}.pol:nth-child(2){--r:3deg}.pol:nth-child(3){--r:2deg}
+  .pol:nth-child(4){--r:-3deg}.pol:nth-child(5){--r:-2deg}.pol:nth-child(6){--r:3deg}
+}
+
+/* ---------- COUNTDOWN ---------- */
+.countdown{background:var(--oxblood);text-align:center;overflow:hidden}
+.countdown::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 320px at 50% 0%,rgba(231,213,183,.12),transparent 70%),linear-gradient(180deg,transparent 60%,rgba(27,7,9,.45))}
+.timer{display:flex;justify-content:center;gap:clamp(8px,3vw,28px);position:relative;margin-top:30px}
+.tbox{min-width:clamp(66px,19vw,128px);padding:clamp(14px,3vw,24px) 8px;border:1px solid var(--line-2);background:rgba(27,7,9,.25)}
+.tbox b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(2rem,9vw,3.5rem);line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.tbox span{display:block;margin-top:12px;font-family:var(--sans);font-size:.58rem;letter-spacing:.26em;text-transform:uppercase;opacity:.8}
+.timer-note{margin-top:30px;opacity:.9;font-style:italic;position:relative}
+.countdown .wrap{position:relative}
+
+/* ---------- PROGRAM ---------- */
+.program{background:var(--bg-2)}
+.timeline{list-style:none;position:relative;margin-top:36px}
+.timeline::before{content:"";position:absolute;left:84px;top:6px;bottom:6px;width:1px;background:var(--line-2)}
+.timeline li{display:grid;grid-template-columns:70px 1fr;gap:34px;padding:14px 0;position:relative}
+.timeline li::after{content:"";position:absolute;left:80px;top:28px;width:9px;height:9px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px var(--bg-2)}
+.timeline time{font-family:var(--display);font-size:1.35rem;color:var(--sand);text-align:right;line-height:1.3}
+.timeline h3{font-family:var(--display);font-size:1.25rem;color:var(--sand)}
+.timeline p{color:var(--sand-dim);font-size:1.02rem}
+
+/* ---------- PLACES ---------- */
+.places{background:var(--bg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.card{background:rgba(231,213,183,.04);border:1px solid var(--line);display:flex;flex-direction:column}
+.card-body{padding:30px 28px 24px;text-align:center}
+.card .tag{display:block;margin-bottom:10px}
+.card h3{font-family:var(--display);font-style:italic;font-size:1.9rem;color:var(--sand);margin-bottom:.3em}
+.card .addr{font-weight:600}
+.card .when{color:var(--rose);font-style:italic;margin-top:2px}
+.card .hint{font-size:1.02rem;color:var(--sand-dim);margin-top:12px}
+.map{aspect-ratio:16/10;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-3)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.55) sepia(.35) brightness(.82) contrast(1.05)}
+.card-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:22px 20px 28px}
+.card-actions .btn{padding:1em 1.2em;font-size:.58rem}
+
+/* ---------- DRESS ---------- */
+.dress{background:var(--bg-3);text-align:center}
+.dress p{font-size:1.25rem}
+.swatches{display:flex;justify-content:center;gap:14px;margin-top:28px}
+.swatches span{width:34px;height:34px;border-radius:50%;border:1px solid var(--line-2)}
+
+/* ---------- RSVP ---------- */
+.rsvp{background:var(--bg-2)}
+form{background:rgba(231,213,183,.04);border:1px solid var(--line);padding:clamp(24px,5vw,48px);margin-top:30px;position:relative}
+form::before{content:"";position:absolute;inset:7px;border:1px solid var(--line);pointer-events:none}
+.field{margin-bottom:30px;position:relative}
+.field>label,.field>.lab{display:block;font-family:var(--sans);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:500;margin-bottom:12px;line-height:1.6}
+.field .opt{text-transform:none;letter-spacing:0;font-family:var(--serif);font-weight:500;color:var(--sand-dim);font-style:italic;font-size:.95rem}
+input[type=text],select,textarea{width:100%;font:inherit;color:var(--sand);background:transparent;border:0;border-bottom:1px solid var(--line-2);padding:8px 2px;border-radius:0;outline:none;transition:border-color .2s}
+input::placeholder{color:var(--sand-dim);opacity:.6}
+input:focus,select:focus,textarea:focus{border-bottom-color:var(--sand)}
+select{appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23e7d5b7' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 4px center}
+select option{background:var(--bg-2);color:var(--sand)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills label{margin:0;letter-spacing:0;text-transform:none;font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--sand)}
+.pills input{position:absolute;opacity:0;pointer-events:none}
+.pills span{display:inline-block;padding:.5em 1.2em;border:1px solid var(--line-2);cursor:pointer;transition:all .2s;user-select:none}
+.pills span:hover{border-color:var(--sand)}
+.pills input:checked+span{background:var(--sand);border-color:var(--sand);color:var(--bg-2)}
+.pills input:focus-visible+span{outline:2px solid var(--rose);outline-offset:2px}
+.details{display:block}
+.details[hidden]{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.status{min-height:1.4em;text-align:center;margin-top:18px;font-size:1.02rem}
+.status.err{color:#ff9f94}
+.submit-row{text-align:center;margin-top:8px}
+.thanks{text-align:center;padding:30px 0}
+.thanks h3{font-family:var(--display);font-style:italic;font-weight:400;font-size:2.4rem;color:var(--sand);margin-bottom:.4em}
+.demo-note{margin-top:14px;font-size:.9rem;color:var(--sand-dim);font-style:italic}
+
+/* ---------- CONTACTS ---------- */
+.contacts{background:var(--bg);text-align:center}
+.contacts[hidden]{display:none}
+.contact-list{display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:center;margin-top:22px}
+.contact-list div{min-width:200px}
+.contact-list b{display:block;font-family:var(--display);font-style:italic;font-weight:400;font-size:1.6rem;color:var(--sand);margin-bottom:.2em}
+.contact-list a{font-size:1.25rem;text-decoration:none;border-bottom:1px solid var(--line-2)}
+
+/* ---------- FOOTER ---------- */
+footer{background:#12050a;color:var(--sand);text-align:center;padding:72px 0 56px}
+footer .script{font-family:var(--display);font-style:italic;font-size:clamp(2.4rem,8vw,3.8rem);margin-top:10px}
+footer p{opacity:.85;margin-top:8px}
+
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
+@media (max-width:520px){
+  body{font-size:19px}
+  .timeline::before{left:62px}
+  .timeline li{grid-template-columns:50px 1fr;gap:28px}
+  .timeline li::after{left:58px}
+  .timeline time{font-size:1.1rem}
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- ОБЛОЖКА -->
+<div id="cover" aria-label="Обложка приглашения">
+  <img class="cover-poster" src="assets/cover-poster.jpg" alt="">
+  <video id="cover-video" src="assets/cover.mp4" poster="assets/cover-poster.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture controlslist="nodownload nofullscreen noplaybackrate"></video>
+  <div class="cover-in">
+    <div class="cover-top">Приглашение на свадьбу</div>
+    <div class="cover-mid">
+      <div class="t">Wedding day</div>
+      <span class="n">Виталина</span>
+      <span class="amp">&</span>
+      <span class="n">Илья</span>
+      <div class="d">24 · 07 · 2027</div>
+    </div>
+    <div class="unlock">
+      <p>Разблокируйте приглашение</p>
+      <div class="track" id="track">
+        <span>Потяните</span>
+        <button class="handle snap" id="handle" type="button" aria-label="Открыть приглашение">›</button>
+      </div>
+    </div>
+  </div>
+</div>
+<button class="music-btn" id="music-btn" type="button" aria-label="Музыка вкл/выкл" title="Музыка">♪</button>
+<audio id="music" loop preload="none"></audio>
+
+<!-- ПРИГЛАШЕНИЕ -->
+<section class="invite" id="top">
+  <div class="wrap reveal" style="text-align:center">
+    <p class="eyebrow">Наша история</p>
+    <h2 class="section-title">Дорогие гости!</h2>
+  </div>
+  <div class="collage reveal">
+    <figure class="pol"><img src="assets/collage/p1.jpg" alt="Виталина и Илья" loading="lazy"></figure>
+    <figure class="pol"><img src="assets/collage/p2.jpg" alt="Виталина и Илья" loading="lazy"></figure>
+    <figure class="pol"><img src="assets/collage/p3.jpg" alt="Виталина и Илья" loading="lazy"></figure>
+    <figure class="pol"><img src="assets/collage/p4.jpg" alt="Виталина и Илья" loading="lazy"></figure>
+    <figure class="pol"><img src="assets/collage/p5.jpg" alt="Виталина и Илья" loading="lazy"></figure>
+    <figure class="pol"><img src="assets/collage/p6.jpg" alt="Виталина и Илья" loading="lazy"></figure>
+  </div>
+  <div class="invite-text reveal">
+    <p>Совсем скоро в нашей жизни произойдёт важное событие — мы создадим семью.</p>
+    <p>Нам будет особенно приятно разделить этот день с самыми близкими и дорогими людьми. Приглашаем вас стать частью нашей истории и провести этот день вместе с нами.</p>
+    <div class="divider"><i></i></div>
+    <p class="sign">Виталина и Илья</p>
+    <a class="btn" href="#rsvp">Подтвердить присутствие</a>
+  </div>
+</section>
+
+<!-- ТАЙМЕР -->
+<section class="section countdown" id="countdown">
+  <div class="wrap reveal">
+    <p class="eyebrow" style="color:var(--sand)">До свадьбы осталось</p>
+    <h2 class="section-title">Считаем дни</h2>
+    <div class="timer" role="timer" aria-live="off">
+      <div class="tbox"><b id="t-d">--</b><span id="l-d">дней</span></div>
+      <div class="tbox"><b id="t-h">--</b><span id="l-h">часов</span></div>
+      <div class="tbox"><b id="t-m">--</b><span id="l-m">минут</span></div>
+      <div class="tbox"><b id="t-s">--</b><span id="l-s">секунд</span></div>
+    </div>
+    <p class="timer-note" id="timer-note">24 июля 2027 года, 11:20</p>
+  </div>
+</section>
+
+<!-- ПРОГРАММА -->
+<section class="section program">
+  <div class="narrow reveal">
+    <p class="eyebrow" style="text-align:center">24 июля 2027</p>
+    <h2 class="section-title">План дня</h2>
+    <ul class="timeline" id="timeline"></ul>
+  </div>
+</section>
+
+<!-- КАК ДОБРАТЬСЯ -->
+<section class="section places" id="places">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow" style="text-align:center">Где всё будет</p>
+      <h2 class="section-title">Как добраться</h2>
+      <p class="lead">Мы собрали для вас карты и маршруты — нажмите на кнопку, и навигатор всё подскажет.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<!-- ДРЕСС-КОД -->
+<section class="section dress">
+  <div class="narrow reveal">
+    <p class="eyebrow">Дресс-код</p>
+    <h2 class="section-title">Без строгих правил</h2>
+    <p>Дресс-кода у нас нет — приходите в том, в чём вам комфортно и красиво. Главное, чтобы настроение было праздничным!</p>
+    <div class="swatches" aria-hidden="true">
+      <span style="background:#e7d5b7"></span>
+      <span style="background:#c58b86"></span>
+      <span style="background:#561828"></span>
+      <span style="background:#2a0d15"></span>
+    </div>
+  </div>
+</section>
+
+<!-- АНКЕТА -->
+<section class="section rsvp" id="rsvp">
+  <div class="narrow reveal">
+    <p class="eyebrow" style="text-align:center">Анкета гостя</p>
+    <h2 class="section-title">Вы с нами?</h2>
+    <p class="lead" style="margin-bottom:0">Пожалуйста, ответьте на несколько вопросов — это поможет нам всё подготовить. Будем благодарны за ответ до <b>1 июня 2027</b>.</p>
+
+    <form id="rsvp-form" novalidate>
+      <div class="field">
+        <label for="f-name">Фамилия и имя</label>
+        <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Например, Иванова Мария" required>
+      </div>
+
+      <div class="field">
+        <span class="lab">Сможете ли вы присутствовать?</span>
+        <div class="pills" role="radiogroup">
+          <label><input type="radio" name="attendance" value="Да, с радостью!"><span>Да, с радостью!</span></label>
+          <label><input type="radio" name="attendance" value="К сожалению, нет"><span>К сожалению, нет</span></label>
+          <label><input type="radio" name="attendance" value="Пока не знаю"><span>Пока не знаю</span></label>
+        </div>
+      </div>
+
+      <div class="details" id="details" hidden>
+        <div class="field">
+          <label for="f-count">Сколько человек придёт <span class="opt">(включая вас)</span></label>
+          <select id="f-count" name="count">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span class="lab">Предпочтения по напиткам <span class="opt">(можно выбрать несколько)</span></span>
+          <div class="pills">
+            <label><input type="checkbox" name="drinks" value="Красное вино"><span>Красное вино</span></label>
+            <label><input type="checkbox" name="drinks" value="Белое вино"><span>Белое вино</span></label>
+            <label><input type="checkbox" name="drinks" value="Шампанское"><span>Шампанское</span></label>
+            <label><input type="checkbox" name="drinks" value="Крепкие напитки"><span>Крепкие напитки</span></label>
+            <label><input type="checkbox" name="drinks" value="Безалкогольные"><span>Безалкогольные</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-allergy">Аллергия или ограничения в еде <span class="opt">(если нет — оставьте пустым)</span></label>
+          <input type="text" id="f-allergy" name="allergy" placeholder="Например, орехи, лактоза, вегетарианское меню">
+        </div>
+
+        <div class="field">
+          <label for="f-transfer">Нужен ли трансфер или ночлег?</label>
+          <select id="f-transfer" name="transfer">
+            <option>Нет, доберусь сам(а)</option>
+            <option>Нужен трансфер</option>
+            <option>Нужно жильё на ночь</option>
+            <option>Нужны и трансфер, и жильё</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="f-song">Какая песня точно заставит вас танцевать? <span class="opt">(по желанию)</span></label>
+          <input type="text" id="f-song" name="song" placeholder="Исполнитель — название">
+        </div>
+      </div>
+
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="submit-row">
+        <button class="btn" type="submit" id="submit-btn">Отправить ответ</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="thanks" id="thanks" hidden>
+      <h3 id="thanks-title">Спасибо!</h3>
+      <p id="thanks-text"></p>
+      <p class="demo-note" id="demo-note" hidden>Демо-режим: отправка не настроена, анкета никуда не ушла (данные в консоли браузера).</p>
+    </div>
+  </div>
+</section>
+
+<section class="section contacts" id="contacts" hidden>
+  <div class="narrow reveal">
+    <p class="eyebrow">Контакты</p>
+    <h2 class="section-title">Если что — звоните</h2>
+    <p class="lead" style="margin-bottom:0">Если возникнут вопросы или вы будете задерживаться — свяжитесь с нами.</p>
+    <div class="contact-list" id="contact-list"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="eyebrow">Будем счастливы видеть вас</p>
+    <p class="script">Виталина & Илья</p>
+    <p>24 июля 2027 · Пенза</p>
+  </div>
+</footer>
+
+<script>
+/* ================================================================
+   НАСТРОЙКИ — всё, что нужно менять, находится здесь
+   ================================================================ */
+const CONFIG = {
+  // Дата и время начала (часовой пояс Пензы: +03:00)
+  weddingDate: '2027-07-24T11:20:00+03:00',
+
+  // Блоки «Как добраться». Адрес используется для карты и кнопок маршрута.
+  places: [
+    {
+      tag: 'Церемония',
+      title: 'Роспись',
+      time: '24 июля, 11:20',
+      address: 'г. Пенза, ул. Кирова, д. 30',
+      hint: 'Просим приехать за 15–20 минут до начала, чтобы спокойно собраться и сделать первые фотографии.'
+    },
+    {
+      tag: 'Банкет',
+      title: 'Ресторан «Засека»',
+      time: '24 июля, 15:00',
+      address: 'г. Пенза, ул. Совхоз-техникум, д. 55',
+      hint: 'Если вам нужен трансфер от места росписи — отметьте это в анкете.'
+    }
+  ],
+
+  // План дня (время — просто текст)
+  program: [
+    { time: '11:20', title: 'Роспись', text: 'Торжественная церемония бракосочетания' },
+    { time: '12:30', title: 'Фотосессия и прогулка', text: 'Поздравления, объятия и общие фото' },
+    { time: '15:00', title: 'Сбор гостей', text: 'Welcome-зона, лёгкие закуски и шампанское' },
+    { time: '16:00', title: 'Праздничный банкет', text: 'Тосты, танцы, торт и, конечно, сюрпризы' },
+    { time: '23:00', title: 'Завершение вечера', text: 'Тёплое прощание до новых встреч' }
+  ],
+
+  // Музыка: положите файл в папку assets под именем music.mp3 (Kai Angel — TV)
+  music: { src: 'assets/music.mp3' },
+
+  // Контакты (блок скрыт, пока список пуст). при необходимости добавьте второй номер
+  contacts: [
+    { name: 'Виталина и Илья', phone: '+7 996 801-55-89' }
+  ],
+
+  // ----- КУДА ПРИХОДЯТ АНКЕТЫ (можно включить любые способы одновременно) -----
+  send: {
+    // 1) Напрямую в Telegram-бота (удобно для демо; токен виден в коде сайта!)
+    // chatId можно оставить пустым: сайт сам найдёт чат, если вы нажали Start у бота (удобно для демо)
+    telegram: { botToken: '9084302737:AAHnmJZe9YwLX69qsSZIbFHSXN1PNq8ub-c', chatId: '' },
+
+    // 2) Через свой прокси (Cloudflare Worker из файла worker.js) — токен спрятан, рекомендуется для боевой версии
+    endpoint: '',
+
+    // 3) На почту через сервис Web3Forms (бесплатный ключ: https://web3forms.com)
+    web3formsKey: 'c5ce0b02-0477-45c5-9aa2-016b6759aa02'
+  }
+};
+
+/* ================================================================
+   ТАЙМЕР
+   ================================================================ */
+(function(){
+  const target = new Date(CONFIG.weddingDate).getTime();
+  const $ = id => document.getElementById(id);
+  const plural = (n, one, few, many) => {
+    n = Math.abs(n) % 100; const n1 = n % 10;
+    if (n > 10 && n < 20) return many;
+    if (n1 > 1 && n1 < 5) return few;
+    if (n1 === 1) return one;
+    return many;
+  };
+  const pad = n => String(n).padStart(2, '0');
+
+  function tick(){
+    const diff = target - Date.now();
+    if (diff <= 0){
+      ['d','h','m','s'].forEach(k => $('t-'+k).textContent = '0');
+      $('timer-note').textContent = 'Наш день настал!';
+      clearInterval(iv);
+      return;
+    }
+    const s = Math.floor(diff / 1000);
+    const d = Math.floor(s / 86400);
+    const h = Math.floor(s % 86400 / 3600);
+    const m = Math.floor(s % 3600 / 60);
+    const sec = s % 60;
+    $('t-d').textContent = d;
+    $('t-h').textContent = pad(h);
+    $('t-m').textContent = pad(m);
+    $('t-s').textContent = pad(sec);
+    $('l-d').textContent = plural(d, 'день', 'дня', 'дней');
+    $('l-h').textContent = plural(h, 'час', 'часа', 'часов');
+    $('l-m').textContent = plural(m, 'минута', 'минуты', 'минут');
+    $('l-s').textContent = plural(sec, 'секунда', 'секунды', 'секунд');
+  }
+  const iv = setInterval(tick, 1000);
+  tick();
+})();
+
+/* ================================================================
+   ПРОГРАММА И КАРТОЧКИ МЕСТ
+   ================================================================ */
+(function(){
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  document.getElementById('timeline').innerHTML = CONFIG.program.map(p =>
+    `<li><time>${esc(p.time)}</time><div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></div></li>`
+  ).join('');
+
+  document.getElementById('cards').innerHTML = CONFIG.places.map(p => {
+    const q = encodeURIComponent(p.address);
+    const map = `https://yandex.ru/map-widget/v1/?text=${q}&z=16`;
+    const yandex = `https://yandex.ru/maps/?rtext=~${q}&rtt=auto`;
+    const gis = `https://2gis.ru/search/${q}`;
+    const google = `https://www.google.com/maps/dir/?api=1&destination=${q}`;
+    return `
+    <article class="card reveal">
+      <div class="card-body">
+        <span class="tag eyebrow">${esc(p.tag)}</span>
+        <h3>${esc(p.title)}</h3>
+        <p class="addr">${esc(p.address)}</p>
+        <p class="when">${esc(p.time)}</p>
+        <p class="hint">${esc(p.hint)}</p>
+      </div>
+      <div class="map"><iframe src="${map}" loading="lazy" title="Карта: ${esc(p.title)}" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="card-actions">
+        <a class="btn" href="${yandex}" target="_blank" rel="noopener">Маршрут в Яндекс</a>
+        <a class="btn ghost" href="${gis}" target="_blank" rel="noopener">2ГИС</a>
+        <a class="btn ghost" href="${google}" target="_blank" rel="noopener">Google</a>
+      </div>
+    </article>`;
+  }).join('');
+})();
+
+/* ================================================================
+   ПОЯВЛЕНИЕ БЛОКОВ ПРИ ПРОКРУТКЕ
+   ================================================================ */
+(function(){
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)){ els.forEach(e => e.classList.add('in')); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  els.forEach(e => io.observe(e));
+})();
+
+/* ================================================================
+   АНКЕТА
+   ================================================================ */
+(function(){
+  const form = document.getElementById('rsvp-form');
+  const details = document.getElementById('details');
+  const statusEl = document.getElementById('status');
+  const btn = document.getElementById('submit-btn');
+  const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+  // показываем детали, только если гость не отказался
+  form.addEventListener('change', () => {
+    const a = form.querySelector('input[name="attendance"]:checked');
+    details.hidden = !a || a.value.startsWith('К сожалению');
+  });
+
+  function collect(){
+    const fd = new FormData(form);
+    const attendance = fd.get('attendance') || '';
+    const declined = attendance.startsWith('К сожалению');
+    return {
+      name: (fd.get('name') || '').trim(),
+      attendance,
+      count: declined ? '' : fd.get('count'),
+      drinks: declined ? '' : fd.getAll('drinks').join(', '),
+      allergy: declined ? '' : (fd.get('allergy') || '').trim(),
+      transfer: declined ? '' : fd.get('transfer'),
+      song: declined ? '' : (fd.get('song') || '').trim(),
+      website: fd.get('website') || ''
+    };
+  }
+
+  function buildMessage(d){
+    const icon = d.attendance.startsWith('Да') ? '✅' : d.attendance.startsWith('К сожалению') ? '❌' : '🤔';
+    const lines = [
+      '💌 <b>Новая анкета гостя</b>',
+      '',
+      `👤 <b>${esc(d.name)}</b>`,
+      `${icon} ${esc(d.attendance)}`
+    ];
+    if (d.count) lines.push(`👥 Человек: ${esc(d.count)}`);
+    if (d.drinks) lines.push(`🍷 Напитки: ${esc(d.drinks)}`);
+    if (d.allergy) lines.push(`⚠️ Аллергия/ограничения: ${esc(d.allergy)}`);
+    if (d.transfer) lines.push(`🚗 Трансфер/ночлег: ${esc(d.transfer)}`);
+    if (d.song) lines.push(`🎵 Песня: ${esc(d.song)}`);
+    return lines.join('\n');
+  }
+
+  function plainMessage(d){
+    return buildMessage(d).replace(/<\/?b>/g, '').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+  }
+
+  async function sendTelegram(d){
+    const t = CONFIG.send.telegram;
+    let chatId = t.chatId;
+    if (!chatId){
+      const u = await (await fetch(`https://api.telegram.org/bot${t.botToken}/getUpdates`)).json();
+      const m = (u.result || []).map(x => x.message && x.message.chat).filter(Boolean).pop();
+      if (!m) throw new Error('Не найден чат: откройте бота в Telegram и нажмите Start');
+      chatId = m.id;
+    }
+    const r = await fetch(`https://api.telegram.org/bot${t.botToken}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chatId, text: buildMessage(d), parse_mode: 'HTML' })
+    });
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.description || 'Telegram error');
+  }
+
+  async function sendEndpoint(d){
+    const r = await fetch(CONFIG.send.endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(d)
+    });
+    if (!r.ok) throw new Error('Endpoint error ' + r.status);
+  }
+
+  async function sendEmail(d){
+    const r = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        access_key: CONFIG.send.web3formsKey,
+        subject: 'Анкета гостя: ' + d.name,
+        from_name: 'Свадебный сайт',
+        'Фамилия и имя': d.name,
+        'Придёт ли': d.attendance,
+        'Сколько человек': d.count || '—',
+        'Напитки': d.drinks || '—',
+        'Аллергия': d.allergy || 'нет',
+        'Трансфер/ночлег': d.transfer || '—',
+        'Любимая песня': d.song || '—',
+        message: plainMessage(d).split('\n').filter(Boolean).join(' | ')
+      })
+    });
+    const j = await r.json();
+    if (!j.success) throw new Error(j.message || 'Email error');
+  }
+
+  function setError(msg){ statusEl.textContent = msg; statusEl.className = 'status err'; }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    statusEl.className = 'status'; statusEl.textContent = '';
+    const d = collect();
+
+    if (d.website) return;                       // бот заполнил скрытое поле
+    if (d.name.length < 2){ setError('Пожалуйста, укажите фамилию и имя.'); form.name.focus(); return; }
+    if (!d.attendance){ setError('Пожалуйста, выберите, сможете ли вы прийти.'); return; }
+
+    const s = CONFIG.send;
+    const jobs = [];
+    const names = [];
+    if (s.telegram.botToken){ jobs.push(sendTelegram(d)); names.push('Telegram'); }
+    if (s.endpoint){ jobs.push(sendEndpoint(d)); names.push('прокси'); }
+    if (s.web3formsKey){ jobs.push(sendEmail(d)); names.push('почта'); }
+    const demo = jobs.length === 0;
+
+    btn.disabled = true; btn.textContent = 'Отправляем…';
+    try{
+      if (demo){
+        console.log('[ДЕМО] Анкета:', d);
+        console.log(plainMessage(d));
+        await new Promise(r => setTimeout(r, 600));
+      } else {
+        const res = await Promise.allSettled(jobs);
+        const bad = res.map((r, i) => r.status === 'rejected' ? names[i] + ': ' + (r.reason && r.reason.message || String(r.reason)) : null).filter(Boolean);
+        bad.forEach(m => console.warn('Канал не сработал:', m));
+        if (!res.some(r => r.status === 'fulfilled')) throw new Error(bad.join('; '));
+        window.__failed = bad;
+      }
+      showThanks(d, demo);
+    } catch(err){
+      console.error(err);
+      const m = String(err && err.message || '');
+      const net = /Failed to fetch|NetworkError|Load failed|network/i.test(m);
+      setError('Не удалось отправить анкету. ' + (net
+        ? 'Не получается связаться с Telegram из этой сети (возможно, он заблокирован без VPN). Попробуйте ещё раз или напишите нам лично.'
+        : (m ? 'Причина: ' + m + '. ' : '') + 'Попробуйте ещё раз или напишите нам лично.'));
+      btn.disabled = false; btn.textContent = 'Отправить ответ';
+    }
+  });
+
+  function showThanks(d, demo){
+    const first = d.name.split(/\s+/)[1] || d.name.split(/\s+/)[0];
+    const title = document.getElementById('thanks-title');
+    const text = document.getElementById('thanks-text');
+    if (d.attendance.startsWith('Да')){
+      title.textContent = 'Спасибо, ' + first + '!';
+      text.textContent = 'Мы очень рады, что вы разделите с нами этот день. До встречи 24 июля!';
+    } else if (d.attendance.startsWith('К сожалению')){
+      title.textContent = 'Спасибо за ответ';
+      text.textContent = 'Очень жаль, что вы не сможете быть с нами. Мы будем думать о вас в этот день.';
+    } else {
+      title.textContent = 'Спасибо, ' + first + '!';
+      text.textContent = 'Мы записали ваш ответ. Когда решите — просто заполните анкету ещё раз или напишите нам.';
+    }
+    const dn = document.getElementById('demo-note');
+    const failed = window.__failed || [];
+    dn.hidden = !demo && !failed.length;
+    dn.textContent = demo ? 'Демо-режим: отправка не настроена, анкета никуда не ушла (данные в консоли браузера).'
+      : 'Служебная пометка для проверки: не сработало — ' + failed.join('; ');
+    form.hidden = true;
+    document.getElementById('thanks').hidden = false;
+    document.getElementById('thanks').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+})();
+
+/* ================================================================
+   ОБЛОЖКА, МУЗЫКА, КОНТАКТЫ
+   ================================================================ */
+(function(){
+  const cover = document.getElementById('cover');
+  const handle = document.getElementById('handle');
+  const track = document.getElementById('track');
+  const audio = document.getElementById('music');
+  const mbtn = document.getElementById('music-btn');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  // видео обложки: на iPhone/в браузере Telegram автозапуск часто блокируется — запускаем вручную
+  const vid = document.getElementById('cover-video');
+  if (vid){
+    vid.muted = true; vid.defaultMuted = true; vid.setAttribute('muted','');
+    vid.setAttribute('playsinline',''); vid.setAttribute('webkit-playsinline','');
+    const tryPlay = () => { const p = vid.play(); if (p && p.catch) p.catch(() => {}); };
+    tryPlay();
+    vid.addEventListener('loadeddata', tryPlay);
+    vid.addEventListener('canplay', tryPlay);
+    ['touchstart','pointerdown','click','scroll'].forEach(ev => document.addEventListener(ev, function once(){ tryPlay(); if (!vid.paused) document.removeEventListener(ev, once); }, { passive: true }));
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) tryPlay(); });
+  }
+
+  // контакты
+  const cs = (CONFIG.contacts || []).filter(c => c.phone);
+  if (cs.length){
+    document.getElementById('contacts').hidden = false;
+    document.getElementById('contact-list').innerHTML = cs.map(c =>
+      `<div><b>${esc(c.name)}</b><a href="tel:${esc(c.phone.replace(/[^+\d]/g,''))}">${esc(c.phone)}</a></div>`).join('');
+  }
+
+  // музыка
+  let musicOk = true;
+  audio.src = CONFIG.music.src;
+  audio.addEventListener('error', () => { musicOk = false; mbtn.classList.remove('show'); });
+  function syncBtn(){ mbtn.classList.toggle('off', audio.paused); }
+  audio.addEventListener('play', syncBtn); audio.addEventListener('pause', syncBtn);
+  mbtn.addEventListener('click', () => { audio.paused ? audio.play().catch(()=>{}) : audio.pause(); });
+
+  function openInvite(){
+    if (cover.classList.contains('open')) return;
+    cover.classList.add('open');
+    document.body.classList.remove('locked');
+    audio.load(); audio.volume = .6;
+    audio.play().then(() => { if (musicOk) mbtn.classList.add('show'); syncBtn(); }).catch(() => {});
+    setTimeout(() => { cover.style.display = 'none'; window.scrollTo(0,0); }, 1200);
+  }
+
+  // если зашли по ссылке с якорем (например, #rsvp) — обложку пропускаем
+  if (location.hash){ cover.style.display = 'none'; document.body.classList.remove('locked'); return; }
+
+  // перетаскивание
+  let dragging = false, startX = 0, x = 0, max = 0;
+  const setX = v => { x = Math.max(0, Math.min(max, v)); handle.style.transform = `translateX(${x}px)`; track.firstElementChild.style.opacity = 1 - x / max; };
+  handle.addEventListener('pointerdown', e => {
+    dragging = true; startX = e.clientX - x; max = track.clientWidth - handle.offsetWidth - 8;
+    handle.classList.remove('snap'); handle.setPointerCapture(e.pointerId);
+  });
+  handle.addEventListener('pointermove', e => { if (dragging) setX(e.clientX - startX); });
+  const end = () => {
+    if (!dragging) return; dragging = false; handle.classList.add('snap');
+    if (x > max * .75){ setX(max); openInvite(); } else setX(0);
+  };
+  handle.addEventListener('pointerup', end); handle.addEventListener('pointercancel', end);
+  // запасной вариант: клавиатура / простой клик без перетаскивания
+  handle.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight'){ e.preventDefault(); max = track.clientWidth - handle.offsetWidth - 8; setX(max); openInvite(); } });
+  handle.addEventListener('click', () => { if (x < 5){ max = track.clientWidth - handle.offsetWidth - 8; setX(max); openInvite(); } });
+})();
+</script>
+</body>
+</html>
